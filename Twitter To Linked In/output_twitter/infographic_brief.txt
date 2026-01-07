@@ -1,0 +1,94 @@
+INFOGRAPHIC CREATIVE BRIEF
+
+1.  Infographic Title:
+    AI Client Acquisition: The 60/40 Split
+
+2.  Platform:
+    LinkedIn (Image Post)
+
+3.  Aspect Ratio:
+    16:9 Landscape (e.g., 1200x627 pixels)
+
+4.  Goal:
+    To educate and persuade AI automation professionals (founders, sales leaders, product managers) that client acquisition hinges more on sales and visibility than purely technical excellence. To shift perception towards a balanced, market-driven approach.
+
+5.  Target Audience:
+    Founders, CEOs, Sales Directors, Marketing Managers, Business Development professionals, and Senior Engineers in AI automation companies. Decision-makers and influencers responsible for growth and market strategy.
+
+6.  Key Message:
+    Success in acquiring clients for AI automation solutions is predominantly driven by effective sales strategies and strong market visibility (60%), with technical prowess accounting for the remaining 40%. Emphasizing value, building trust, and generating visibility are paramount for converting technical solutions into business wins.
+
+7.  Infographic Points:
+    -   AI Client Acquisition: 60% Sales & Visibility
+    -   AI Client Acquisition: 40% Technical Skill
+    -   Truth: Tech Alone Doesn't Sell
+    -   Key: Communicate Value, Not Just Code
+    -   Build Trust, Not Just Solutions
+    -   Visibility Generates Qualified Leads
+
+8.  Visual Style & Tone:
+    Clean, minimal, professional, modern, and trustworthy. Avoid clutter. Use ample negative space. The tone should be authoritative yet approachable, emphasizing practical insight.
+
+9.  Color Palette Suggestions:
+    -   Primary Professional Blue (e.g., #0077B5 - LinkedIn blue, or a darker corporate blue like #1A3E63)
+    -   Secondary/Accent Green (e.g., #2ECC71 for growth/success) or a bright teal (#00C2B8) for innovation.
+    -   Neutral Background: Clean White (#FFFFFF) or very light grey (#F8F8F8)
+    -   Text: Dark Grey (#333333) for readability, with white for contrast on darker backgrounds.
+
+10. Typography Suggestions:
+    -   Headline: A strong, modern sans-serif (e.g., Montserrat Bold, Lato Bold, Open Sans ExtraBold)
+    -   Body/Points: A highly readable, clean sans-serif (e.g., Open Sans, Lato Regular, Roboto)
+    -   Keep font families minimal (max 2 distinct fonts).
+
+11. Layout & Hierarchy Guidance:
+
+    A.  Top Section (approx. 15% height):
+        -   **Headline:** "AI Client Acquisition: The 60/40 Split"
+            -   Large, bold font. Centered or left-aligned for impact.
+        -   Optional short sub-headline (smaller): "Why Sales & Visibility Outpace Pure Technical Prowess"
+
+    B.  Middle Section (approx. 70% height):
+        -   **The Core Split Visual (upper half of middle section):**
+            -   Visually represent the 60/40 split prominently.
+            -   Option 1 (Recommended): Two distinct, horizontally aligned blocks/cards.
+                -   Left Block (approx. 60% width):
+                    -   Text: "60% Sales & Visibility" (Large, bold)
+                    -   Icon: A relevant icon (see #12)
+                    -   Background color could be a slightly lighter shade of the primary blue or an accent color.
+                -   Right Block (approx. 40% width):
+                    -   Text: "40% Technical Skill" (Large, bold)
+                    -   Icon: A relevant icon (see #12)
+                    -   Background color could be white or a very light grey, contrasting with the 60% block.
+            -   Ensure clear visual separation or a subtle arrow/connection implying that both are part of the same process.
+
+        -   **Supporting Points (lower half of middle section):**
+            -   Below the 60/40 split, present the remaining four points.
+            -   Arrangement: A clean 2x2 grid is ideal for readability and balance in landscape.
+            -   Each of the four sections should include:
+                -   A small, clean icon (left-aligned or centered above text).
+                -   The point's text (e.g., "Truth: Tech Alone Doesn't Sell") – concise, one line if possible.
+            -   Use ample white space around each point.
+
+    C.  Bottom Section (approx. 10-15% height):
+        -   **Footer Line:** Small, subtle text.
+            -   Includes [Your Company Name/Logo Spot] | [Your Website/LinkedIn Profile URL]
+            -   Centered or right-aligned.
+
+12. Visual Element Suggestions:
+    -   Icons: Modern, flat, or line-art style. Consistent design.
+        -   For "Sales & Visibility": Megaphone, target with arrow, upward trend graph, handshake, spotlight.
+        -   For "Technical Skill": Gear, microchip, code brackets < />, circuit board, circuit brain icon.
+        -   For "Truth: Tech Alone Doesn't Sell": 'X' mark over a tech icon, a puzzle piece missing, a barrier.
+        -   For "Key: Communicate Value, Not Just Code": Speech bubble with dollar sign/lightbulb, a bridge, a translator icon.
+        -   For "Build Trust, Not Just Solutions": Handshake, shield, lock, bridge, connected puzzle pieces.
+        -   For "Visibility Generates Qualified Leads": Magnifying glass, eye with signal waves, funnel, beacon.
+    -   Dividers: Use subtle lines or changes in background color to delineate sections rather than heavy borders.
+    -   Overall: Prioritize clarity and avoid busy backgrounds or complex gradients.
+
+13. Text Block Considerations:
+    -   Headline: Max 1-2 lines for primary headline.
+    -   60%/40% labels: 1 line each.
+    -   Supporting points (the 4 bullet points): Use the provided text directly as labels. Keep them to a single line where possible, or wrap concisely. Ensure text size is readable on mobile devices without pinching/zooming.
+
+14. Footer Content:
+    [Your Company Name/Logo] | [YourWebsite.com or Your LinkedIn Profile URL]

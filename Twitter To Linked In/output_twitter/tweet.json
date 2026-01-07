@@ -1,0 +1,158 @@
+{
+  "tweet_url": "https://x.com/AutomationKing0/status/1998667927306772697?s=20",
+  "tweet_id": "1998667927306772697",
+  "timestamp": "Wed Dec 10 08:15:41 +0000 2025",
+  "author_name": "Jokotoye Emmanuel",
+  "author_handle": "@AutomationKing0",
+  "text": "The Truth Nobody Tells You About Getting Clients in AI Automation Let me tell you one hard truth that took me a long time to accept: Getting clients in AI Automation is 60% sales and visibility… and only 40% technical skill. Most people don’t like hearing this. Because it’s https://t.co/ybuHEGFNn5",
+  "likes": 167,
+  "retweets": 29,
+  "replies": 20,
+  "views": 4913,
+  "media_urls": [],
+  "raw": {
+    "views": 4913,
+    "retweets": 29,
+    "quotes": 2,
+    "likes": 167,
+    "reply": 20,
+    "retweeted": 29,
+    "bookmarks": 121,
+    "tweet": "The Truth Nobody Tells You About Getting Clients in AI Automation\n\nLet me tell you one hard truth that took me a long time to accept:\n\nGetting clients in AI Automation is 60% sales and visibility… and only 40% technical skill.\n\nMost people don’t like hearing this.\nBecause it’s https://t.co/ybuHEGFNn5",
+    "full_tweet": "The Truth Nobody Tells You About Getting Clients in AI Automation\n\nLet me tell you one hard truth that took me a long time to accept:\n\nGetting clients in AI Automation is 60% sales and visibility… and only 40% technical skill.\n\nMost people don’t like hearing this.\nBecause it’s https://t.co/ybuHEGFNn5",
+    "created_at": "Wed Dec 10 08:15:41 +0000 2025",
+    "tweet_id": "1998667927306772697",
+    "post_url": "https://www.x.com/AutomationKing0/status/1998667927306772697",
+    "entities": {
+      "hashtags": [],
+      "media": [
+        {
+          "display_url": "pic.x.com/ybuHEGFNn5",
+          "expanded_url": "https://x.com/AutomationKing0/status/1998667927306772697/photo/1",
+          "id_str": "1998667765519945728",
+          "indices": [
+            278,
+            301
+          ],
+          "media_key": "3_1998667765519945728",
+          "media_url_https": "https://pbs.twimg.com/media/G7yxvkvXEAAnQeb.jpg",
+          "type": "photo",
+          "url": "https://t.co/ybuHEGFNn5",
+          "ext_media_availability": {
+            "status": "Available"
+          },
+          "features": {
+            "large": {
+              "faces": []
+            },
+            "medium": {
+              "faces": []
+            },
+            "small": {
+              "faces": []
+            },
+            "orig": {
+              "faces": []
+            }
+          },
+          "sizes": {
+            "large": {
+              "h": 1260,
+              "w": 1260,
+              "resize": "fit"
+            },
+            "medium": {
+              "h": 1200,
+              "w": 1200,
+              "resize": "fit"
+            },
+            "small": {
+              "h": 680,
+              "w": 680,
+              "resize": "fit"
+            },
+            "thumb": {
+              "h": 150,
+              "w": 150,
+              "resize": "crop"
+            }
+          },
+          "original_info": {
+            "height": 1260,
+            "width": 1260,
+            "focus_rects": [
+              {
+                "x": 0,
+                "y": 0,
+                "w": 1260,
+                "h": 706
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "w": 1260,
+                "h": 1260
+              },
+              {
+                "x": 155,
+                "y": 0,
+                "w": 1105,
+                "h": 1260
+              },
+              {
+                "x": 535,
+                "y": 0,
+                "w": 630,
+                "h": 1260
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "w": 1260,
+                "h": 1260
+              }
+            ]
+          },
+          "allow_download_status": {
+            "allow_download": true
+          },
+          "media_results": {
+            "result": {
+              "media_key": "3_1998667765519945728"
+            }
+          }
+        }
+      ],
+      "symbols": [],
+      "timestamps": [],
+      "urls": [],
+      "user_mentions": []
+    },
+    "user": {
+      "typename": "User",
+      "id": "VXNlcjoxNjMwNTUxMzk4ODMxMDcxMjM0",
+      "rest_id": "1630551398831071234",
+      "affiliates_highlighted_label": {},
+      "parody_commentary_fan_label": "None",
+      "is_blue_verified": true,
+      "profile_picture": "https://pbs.twimg.com/profile_images/2001810251641696257/sWMIfH0Z_normal.jpg",
+      "profile_name": "Jokotoye Emmanuel",
+      "profile_handle": "AutomationKing0",
+      "profile_url": "https://www.x.com/AutomationKing0",
+      "description": "Founder @NexithAIAcademy 🌍 | Engineering the future of African Tech. | AI Automation Expert. | Empowering 100k AI Builders by 2030. 🚀",
+      "likes_count": 97,
+      "followers_count": 2803,
+      "following_count": 125,
+      "listed_count": 8,
+      "location": null,
+      "media_count": 128,
+      "pinned_tweet_ids_str": [
+        "1924547434257973346"
+      ],
+      "statuses_count": 1235,
+      "verified": false,
+      "translator_type": "none",
+      "withheld_in_countries": []
+    }
+  }
+}
